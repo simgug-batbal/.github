@@ -1,12 +1,7 @@
-## Hi there 👋
+# BatBal - Simone Guglielmino's Ph.D. Project Landing Page
 
-<!--
-
-**Here are some ideas to get you started:**
-
-🙋‍♀️ A short introduction - what is your organization all about?
-🌈 Contribution guidelines - how can the community get involved?
-👩‍💻 Useful resources - where can the community find your docs? Is there anything else the community should know?
-🍿 Fun facts - what does your team eat for breakfast?
-🧙 Remember, you can do mighty things with the power of [Markdown](https://docs.github.com/github/writing-on-github/getting-started-with-writing-and-formatting-on-github/basic-writing-and-formatting-syntax)
--->
+- Title: Battery Cell Impedance Spectroscopy and Balancing Using Integrated Switched-Capacitor Power Converter - BatBal
+- Author: [Simone Guglielmino](mailto:simgug@dtu.dk)
+- Supervisor: Michael A. E. Andersen, DTU Electro
+- Start Date: 2023.04.01
+- End Date: 2026.11.28
